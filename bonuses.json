@@ -1,167 +1,5 @@
 [
   {
-    "text": "Increased Stardust for catching Minior",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust.png",
-    "eventName": "Minior Showers: Leonids 2026",
-    "eventSlug": "minior-showers-leonids-2026",
-    "start": "2026-11-14T17:00:00",
-    "end": "2026-11-19T23:59:00",
-    "rotating": false
-  },
-  {
-    "text": "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png",
-    "eventName": "Minior Showers: Leonids 2026",
-    "eventSlug": "minior-showers-leonids-2026",
-    "start": "2026-11-14T17:00:00",
-    "end": "2026-11-19T23:59:00",
-    "rotating": false
-  },
-  {
-    "text": "Power Spots will refresh more frequently",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
-    "eventName": "Eternamax Eternatus Returns",
-    "eventSlug": "eternamax-eternatus-max-battles-2026",
-    "start": "2026-11-21T11:00:00",
-    "end": "2026-11-21T14:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Max Particle collection limit increased to 2,400",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticles.png",
-    "eventName": "Eternamax Eternatus Returns",
-    "eventSlug": "eternamax-eternatus-max-battles-2026",
-    "start": "2026-11-21T11:00:00",
-    "end": "2026-11-21T14:00:00",
-    "rotating": false
-  },
-  {
-    "text": "8× Max Particles from Power Spots",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
-    "eventName": "Eternamax Eternatus Returns",
-    "eventSlug": "eternamax-eternatus-max-battles-2026",
-    "start": "2026-11-21T11:00:00",
-    "end": "2026-11-21T14:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Increased Spawns",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "1/4 Egg Hatch Distance",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/eggdistance.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "3-hour Incense",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "1-hour Lures",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "2× Fang-Bonbons",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "2x Chance for Trainers level 31 and up to receive Candy XL from catching Pokémon",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candyxl.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "One additional Special Trade can be made for a maximum of two for the day",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/trade.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Trades made will require 50% less Stardust",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png",
-    "eventName": "Pawniard Community Day",
-    "eventSlug": "november-communityday2026",
-    "start": "2026-11-21T14:00:00",
-    "end": "2026-11-21T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Chance to receive Max Particles when catching event-themed Pokémon in the wild or after Max Battles",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
-    "eventName": "Dynamax Trails",
-    "eventSlug": "dynamax-trails-2026",
-    "start": "2026-11-16T10:00:00",
-    "end": "2026-11-23T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "More Power Spots than usual will be active",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
-    "eventName": "Dynamax Trails",
-    "eventSlug": "dynamax-trails-2026",
-    "start": "2026-11-16T10:00:00",
-    "end": "2026-11-23T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "2× Fang-Sternenstaub (ab Rang 15)",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png",
-    "eventName": "Dynamax Trails",
-    "eventSlug": "dynamax-trails-2026",
-    "start": "2026-11-16T10:00:00",
-    "end": "2026-11-23T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "1/2 Candy and Stardust cost to activate the Dynamax Cannon Adventure Effect (ab Rang 35)",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png",
-    "eventName": "Dynamax Trails",
-    "eventSlug": "dynamax-trails-2026",
-    "start": "2026-11-16T10:00:00",
-    "end": "2026-11-23T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Additional Candy and Candy XL from Max Battles (ab Rang 55)",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candyxl.png",
-    "eventName": "Dynamax Trails",
-    "eventSlug": "dynamax-trails-2026",
-    "start": "2026-11-16T10:00:00",
-    "end": "2026-11-23T20:00:00",
-    "rotating": false
-  },
-  {
     "text": "Remote Raid limit increased to 20 from Friday, November 27, at 5:00 p.m. to Saturday, November 28, 2026, at 8:00 p.m. PST",
     "image": "https://cdn.leekduck.com/assets/img/events/bonuses/remoteraidpass.png",
     "eventName": "Clefable Super Mega Raid Day",
@@ -262,7 +100,7 @@
   },
   {
     "text": "2× Fang-Sternenstaub",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust.png",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png",
     "eventName": "Twilight Wishes",
     "eventSlug": "twilight-wishes-2026",
     "start": "2026-11-24T10:00:00",
@@ -271,7 +109,7 @@
   },
   {
     "text": "3× Fang-Sternenstaub (Deluxe)",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust.png",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust3x.png",
     "eventName": "Twilight Wishes",
     "eventSlug": "twilight-wishes-2026",
     "start": "2026-11-24T10:00:00",

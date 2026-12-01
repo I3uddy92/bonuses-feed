@@ -1,74 +1,317 @@
 [
   {
-    "name": "Noibat",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_714_00.png",
+    "name": "Wimpod",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
     "canBeShiny": true,
-    "eventName": "Noibat Spotlight Hour",
-    "eventSlug": "pokemonspotlighthour2026-11-26",
-    "start": "2026-11-26T18:00:00",
-    "end": "2026-11-26T19:00:00"
+    "eventName": "Wimpod Spotlight Hour",
+    "eventSlug": "pokemonspotlighthour2026-12-03",
+    "start": "2026-12-03T18:00:00",
+    "end": "2026-12-03T19:00:00"
   },
   {
-    "name": "Clefairy",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_035_00.png",
+    "name": "Slowpoke",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_079_00.png",
     "canBeShiny": false,
-    "eventName": "Twilight Wishes",
-    "eventSlug": "twilight-wishes-2026",
-    "start": "2026-11-24T10:00:00",
-    "end": "2026-11-30T20:00:00"
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
   },
   {
-    "name": "Jigglypuff",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_039_00.png",
+    "name": "Shellder",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_090_00.png",
     "canBeShiny": false,
-    "eventName": "Twilight Wishes",
-    "eventSlug": "twilight-wishes-2026",
-    "start": "2026-11-24T10:00:00",
-    "end": "2026-11-30T20:00:00"
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
   },
   {
-    "name": "Staryu",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_120_00.png",
+    "name": "Wingull",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_278_00.png",
     "canBeShiny": false,
-    "eventName": "Twilight Wishes",
-    "eventSlug": "twilight-wishes-2026",
-    "start": "2026-11-24T10:00:00",
-    "end": "2026-11-30T20:00:00"
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
   },
   {
-    "name": "Chimecho",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_358_00.png",
+    "name": "Slakoth",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_287_00.png",
     "canBeShiny": false,
-    "eventName": "Twilight Wishes",
-    "eventSlug": "twilight-wishes-2026",
-    "start": "2026-11-24T10:00:00",
-    "end": "2026-11-30T20:00:00"
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
   },
   {
-    "name": "Munna",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_517_00.png",
+    "name": "Rowlet",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm722.icon.png",
     "canBeShiny": false,
-    "eventName": "Twilight Wishes",
-    "eventSlug": "twilight-wishes-2026",
-    "start": "2026-11-24T10:00:00",
-    "end": "2026-11-30T20:00:00"
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
   },
   {
-    "name": "Elgyem",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_605_00.png",
+    "name": "Litten",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm725.icon.png",
     "canBeShiny": false,
-    "eventName": "Twilight Wishes",
-    "eventSlug": "twilight-wishes-2026",
-    "start": "2026-11-24T10:00:00",
-    "end": "2026-11-30T20:00:00"
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
   },
   {
-    "name": "Rockruff",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm744.icon.png",
+    "name": "Popplio",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm728.icon.png",
     "canBeShiny": false,
-    "eventName": "Twilight Wishes",
-    "eventSlug": "twilight-wishes-2026",
-    "start": "2026-11-24T10:00:00",
-    "end": "2026-11-30T20:00:00"
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
+    "name": "Sandygast",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm769.icon.png",
+    "canBeShiny": false,
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
+    "name": "Snorlax",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_143_00.png",
+    "canBeShiny": false,
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
+    "name": "Hoppip",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_187_00.png",
+    "canBeShiny": false,
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
+    "name": "Lotad",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_270_00.png",
+    "canBeShiny": false,
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
+    "name": "Shroomish",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_285_00.png",
+    "canBeShiny": false,
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
+    "name": "Alolan Exeggutor",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_103_61.png",
+    "canBeShiny": false,
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
+    "name": "Starly",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
+    "canBeShiny": true,
+    "eventName": "Starly Spotlight Hour",
+    "eventSlug": "pokemonspotlighthour2026-12-10",
+    "start": "2026-12-10T18:00:00",
+    "end": "2026-12-10T19:00:00"
+  },
+  {
+    "name": "Vulpix",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_00.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Alolan Vulpix",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_037_61.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Grookey",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Scorbunny",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm813.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Lechonk",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm915.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Tinkatink",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm957.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Piplup",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_393_00.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Zorua",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm570.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Pawniard",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_624_00.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Sobble",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm816.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Nickit",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm827.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Frigibax",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm996.icon.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Gible",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Deino",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_633_00.png",
+    "canBeShiny": true,
+    "eventName": "December Community Day 2026",
+    "eventSlug": "december-communityday2026",
+    "start": "2026-12-12T14:00:00",
+    "end": "2026-12-13T17:00:00"
+  },
+  {
+    "name": "Charmander",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
+    "canBeShiny": true,
+    "eventName": "Pokémon Champions Celebration Event 2026",
+    "eventSlug": "pokemon-champions-celebration-event-2026",
+    "start": "2026-12-08T10:00:00",
+    "end": "2026-12-14T20:00:00"
+  },
+  {
+    "name": "Starly",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
+    "canBeShiny": true,
+    "eventName": "Pokémon Champions Celebration Event 2026",
+    "eventSlug": "pokemon-champions-celebration-event-2026",
+    "start": "2026-12-08T10:00:00",
+    "end": "2026-12-14T20:00:00"
+  },
+  {
+    "name": "Grookey",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
+    "canBeShiny": true,
+    "eventName": "Pokémon Champions Celebration Event 2026",
+    "eventSlug": "pokemon-champions-celebration-event-2026",
+    "start": "2026-12-08T10:00:00",
+    "end": "2026-12-14T20:00:00"
+  },
+  {
+    "name": "Absol",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_359_00.png",
+    "canBeShiny": true,
+    "eventName": "Pokémon Champions Celebration Event 2026",
+    "eventSlug": "pokemon-champions-celebration-event-2026",
+    "start": "2026-12-08T10:00:00",
+    "end": "2026-12-14T20:00:00"
+  },
+  {
+    "name": "Gible",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
+    "canBeShiny": true,
+    "eventName": "Pokémon Champions Celebration Event 2026",
+    "eventSlug": "pokemon-champions-celebration-event-2026",
+    "start": "2026-12-08T10:00:00",
+    "end": "2026-12-14T20:00:00"
+  },
+  {
+    "name": "Minior (Meteor Form)",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
+    "canBeShiny": false,
+    "eventName": "Minior Showers: Geminids 2026",
+    "eventSlug": "minior-showers-geminids-2026",
+    "start": "2026-12-11T17:00:00",
+    "end": "2026-12-16T23:59:00"
   }
 ]

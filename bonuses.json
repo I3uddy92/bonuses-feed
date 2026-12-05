@@ -1,95 +1,5 @@
 [
   {
-    "text": "Max Particle collection limit increased to 1,600",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticles.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "All Power Spots will host Gigantamax Battles",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Power Spots will refresh more frequently",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Additional Power Spots will be active",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/powerspot.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "8× Max Particles from Power Spots",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Up to three Special Trades for the day",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/trade.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "From December 4 at 4:00 p.m. to December 5 at 8:00 p.m. PST (GMT −8), the daily Remote Raid limit will increase from 10 to 20",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/remoteraidpass.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "2× Max Particles from exploring",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "1/4 Adventuring distance to receive Max Particles",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/maxparticle.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
-    "text": "2× XP from Max Battles",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
-    "eventName": "Gigantamax Inteleon Max Battle Day",
-    "eventSlug": "gigantamax-inteleon-max-battle-day-2026",
-    "start": "2026-12-05T14:00:00",
-    "end": "2026-12-05T17:00:00",
-    "rotating": false
-  },
-  {
     "text": "2× Raid XP",
     "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
     "eventName": "Tropical Paradise",
@@ -258,6 +168,60 @@
     "eventSlug": "minior-showers-geminids-2026",
     "start": "2026-12-11T17:00:00",
     "end": "2026-12-16T23:59:00",
+    "rotating": false
+  },
+  {
+    "text": "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/remoteraidpass.png",
+    "eventName": "Clone Special Raid Day",
+    "eventSlug": "clone-special-raid-day-2026",
+    "start": "2026-12-19T00:00:00",
+    "end": "2026-12-19T23:59:00",
+    "rotating": false
+  },
+  {
+    "text": "Receive up to six free Raid Passes from spinning Gym Photo Discs from 12:00 a.m. to 11:59 p.m. local time",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
+    "eventName": "Clone Special Raid Day",
+    "eventSlug": "clone-special-raid-day-2026",
+    "start": "2026-12-19T00:00:00",
+    "end": "2026-12-19T23:59:00",
+    "rotating": false
+  },
+  {
+    "text": "Receive up to 14 Raid Passes from spinning Gym Photo Discs",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
+    "eventName": "Clone Special Raid Day",
+    "eventSlug": "clone-special-raid-day-2026",
+    "start": "2026-12-19T00:00:00",
+    "end": "2026-12-19T23:59:00",
+    "rotating": false
+  },
+  {
+    "text": "Increased chance to get Rare Candy XL from Raid Battles",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/rarecandyxl.png",
+    "eventName": "Clone Special Raid Day",
+    "eventSlug": "clone-special-raid-day-2026",
+    "start": "2026-12-19T00:00:00",
+    "end": "2026-12-19T23:59:00",
+    "rotating": false
+  },
+  {
+    "text": "50% more XP from Raid Battles",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
+    "eventName": "Clone Special Raid Day",
+    "eventSlug": "clone-special-raid-day-2026",
+    "start": "2026-12-19T00:00:00",
+    "end": "2026-12-19T23:59:00",
+    "rotating": false
+  },
+  {
+    "text": "2× Stardust from Raid Battles",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust2x.png",
+    "eventName": "Clone Special Raid Day",
+    "eventSlug": "clone-special-raid-day-2026",
+    "start": "2026-12-19T00:00:00",
+    "end": "2026-12-19T23:59:00",
     "rotating": false
   },
   {

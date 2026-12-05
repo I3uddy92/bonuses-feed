@@ -1,14 +1,5 @@
 [
   {
-    "name": "Wimpod",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
-    "canBeShiny": true,
-    "eventName": "Wimpod Spotlight Hour",
-    "eventSlug": "pokemonspotlighthour2026-12-03",
-    "start": "2026-12-03T18:00:00",
-    "end": "2026-12-03T19:00:00"
-  },
-  {
     "name": "Slowpoke",
     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_079_00.png",
     "canBeShiny": false,
@@ -313,5 +304,14 @@
     "eventSlug": "minior-showers-geminids-2026",
     "start": "2026-12-11T17:00:00",
     "end": "2026-12-16T23:59:00"
+  },
+  {
+    "name": "Bergmite",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
+    "canBeShiny": true,
+    "eventName": "Bergmite Spotlight Hour",
+    "eventSlug": "pokemonspotlighthour2026-12-17",
+    "start": "2026-12-17T18:00:00",
+    "end": "2026-12-17T19:00:00"
   }
 ]

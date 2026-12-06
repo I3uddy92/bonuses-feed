@@ -108,6 +108,15 @@
     "end": "2026-12-07T20:00:00"
   },
   {
+    "name": "Cherubi",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pm420.icon.png",
+    "canBeShiny": false,
+    "eventName": "Tropical Paradise",
+    "eventSlug": "tropical-paradise-2026",
+    "start": "2026-12-01T10:00:00",
+    "end": "2026-12-07T20:00:00"
+  },
+  {
     "name": "Alolan Exeggutor",
     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons_crop/pokemon_icon_103_61.png",
     "canBeShiny": false,

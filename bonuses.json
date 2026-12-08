@@ -1,23 +1,5 @@
 [
   {
-    "text": "2× Raid XP",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
-    "eventName": "Tropical Paradise",
-    "eventSlug": "tropical-paradise-2026",
-    "start": "2026-12-01T10:00:00",
-    "end": "2026-12-07T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "5× Mega Energy for exploring with Slowpoke, Slowbro, or Slowking as your buddy after Mega Evolving Slowbro at least once",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/megaevolution.png",
-    "eventName": "Tropical Paradise",
-    "eventSlug": "tropical-paradise-2026",
-    "start": "2026-12-01T10:00:00",
-    "end": "2026-12-07T20:00:00",
-    "rotating": false
-  },
-  {
     "text": "Increased Spawns",
     "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png",
     "eventName": "December Community Day 2026",
@@ -118,7 +100,7 @@
   },
   {
     "text": "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/none.png",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/pokemon_home_transporter.png",
     "eventName": "Pokémon Champions Celebration Event 2026",
     "eventSlug": "pokemon-champions-celebration-event-2026",
     "start": "2026-12-08T10:00:00",

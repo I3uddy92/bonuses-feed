@@ -1,68 +1,5 @@
 [
   {
-    "text": "Increased chance to encounter Kecleon at PokéStops",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/pokestop.png",
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "7× GO Transporter Energy gained per hour to send a Pokémon from Pokémon GO to Pokémon HOME",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/pokemon_home_transporter.png",
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "2× Candy for catching Pokémon",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/candy.png",
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "3,000 additional XP from completing Raid Battles",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Receive up to two free Raid Passes per day from spinning Gym Photo Discs (Deluxe)",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/freeraidpass.png",
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00",
-    "rotating": false
-  },
-  {
-    "text": "Increased Stardust for catching Minior",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/stardust.png",
-    "eventName": "Minior Showers: Geminids 2026",
-    "eventSlug": "minior-showers-geminids-2026",
-    "start": "2026-12-11T17:00:00",
-    "end": "2026-12-16T23:59:00",
-    "rotating": false
-  },
-  {
-    "text": "Increased chance to encounter Minior from 5:00 p.m. to 9:00 p.m. local time each day",
-    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png",
-    "eventName": "Minior Showers: Geminids 2026",
-    "eventSlug": "minior-showers-geminids-2026",
-    "start": "2026-12-11T17:00:00",
-    "end": "2026-12-16T23:59:00",
-    "rotating": false
-  },
-  {
     "text": "Remote Raid limit increased to 20 from Friday, December 18, at 2:00 a.m. to Sunday, December 20, 2026, at 1:59 a.m. PST",
     "image": "https://cdn.leekduck.com/assets/img/events/bonuses/remoteraidpass.png",
     "eventName": "Clone Special Raid Day",
@@ -195,6 +132,69 @@
     "eventSlug": "winter-holiday-2026",
     "start": "2026-12-22T10:00:00",
     "end": "2026-12-28T20:00:00",
+    "rotating": false
+  },
+  {
+    "text": "Increased Spawns",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/wildgrass.png",
+    "eventName": "Treecko Community Day Classic",
+    "eventSlug": "january-communitydayclassic2027",
+    "start": "2027-01-02T14:00:00",
+    "end": "2027-01-02T17:00:00",
+    "rotating": false
+  },
+  {
+    "text": "3× Fang-XP",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/xp.png",
+    "eventName": "Treecko Community Day Classic",
+    "eventSlug": "january-communitydayclassic2027",
+    "start": "2027-01-02T14:00:00",
+    "end": "2027-01-02T17:00:00",
+    "rotating": false
+  },
+  {
+    "text": "3-hour Incense",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/incense.png",
+    "eventName": "Treecko Community Day Classic",
+    "eventSlug": "january-communitydayclassic2027",
+    "start": "2027-01-02T14:00:00",
+    "end": "2027-01-02T17:00:00",
+    "rotating": false
+  },
+  {
+    "text": "1-hour Lures",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/lure.png",
+    "eventName": "Treecko Community Day Classic",
+    "eventSlug": "january-communitydayclassic2027",
+    "start": "2027-01-02T14:00:00",
+    "end": "2027-01-02T17:00:00",
+    "rotating": false
+  },
+  {
+    "text": "Increased chance to encounter Shiny Abra",
+    "image": "https://cdn.leekduck.com/assets/img/events/bonuses/none.png",
+    "eventName": "New Year's 2027",
+    "eventSlug": "new-years-2027",
+    "start": "2026-12-29T10:00:00",
+    "end": "2027-01-04T20:00:00",
+    "rotating": false
+  },
+  {
+    "text": "Shiny Aipom",
+    "image": null,
+    "eventName": "New Year's 2027",
+    "eventSlug": "new-years-2027",
+    "start": "2026-12-29T10:00:00",
+    "end": "2027-01-04T20:00:00",
+    "rotating": false
+  },
+  {
+    "text": "and Shiny Popplio from Field Research and Timed Research",
+    "image": null,
+    "eventName": "New Year's 2027",
+    "eventSlug": "new-years-2027",
+    "start": "2026-12-29T10:00:00",
+    "end": "2027-01-04T20:00:00",
     "rotating": false
   },
   {

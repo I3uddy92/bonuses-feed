@@ -1,140 +1,5 @@
 [
   {
-    "name": "Charmander",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_004_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Porygon",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_137_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Mudkip",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_258_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Bagon",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_371_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Starly",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_396_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Cottonee",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_546_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Wimpod",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm767.icon.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Grookey",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm810.icon.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Flamigo",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm973.icon.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Grumpig",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_326_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Flygon",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_330_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Absol",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_359_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Gible",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_443_00.png",
-    "canBeShiny": true,
-    "eventName": "Pokémon Champions Celebration Event 2026",
-    "eventSlug": "pokemon-champions-celebration-event-2026",
-    "start": "2026-12-08T10:00:00",
-    "end": "2026-12-14T20:00:00"
-  },
-  {
-    "name": "Minior (Meteor Form)",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/poke_capture_0774_000_uk_n_00000000_f_n.png",
-    "canBeShiny": false,
-    "eventName": "Minior Showers: Geminids 2026",
-    "eventSlug": "minior-showers-geminids-2026",
-    "start": "2026-12-11T17:00:00",
-    "end": "2026-12-16T23:59:00"
-  },
-  {
-    "name": "Bergmite",
-    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pm712.icon.png",
-    "canBeShiny": true,
-    "eventName": "Bergmite Spotlight Hour",
-    "eventSlug": "pokemonspotlighthour2026-12-17",
-    "start": "2026-12-17T18:00:00",
-    "end": "2026-12-17T19:00:00"
-  },
-  {
     "name": "Delibird",
     "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_225_00.png",
     "canBeShiny": true,
@@ -187,5 +52,32 @@
     "eventSlug": "winter-holiday-2026",
     "start": "2026-12-22T10:00:00",
     "end": "2026-12-28T20:00:00"
+  },
+  {
+    "name": "Plusle",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_311_00.png",
+    "canBeShiny": true,
+    "eventName": "Plusle and Minun Spotlight Hour",
+    "eventSlug": "pokemonspotlighthour2026-12-31",
+    "start": "2026-12-31T18:00:00",
+    "end": "2026-12-31T19:00:00"
+  },
+  {
+    "name": "Minun",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_312_00.png",
+    "canBeShiny": true,
+    "eventName": "Plusle and Minun Spotlight Hour",
+    "eventSlug": "pokemonspotlighthour2026-12-31",
+    "start": "2026-12-31T18:00:00",
+    "end": "2026-12-31T19:00:00"
+  },
+  {
+    "name": "Treecko",
+    "image": "https://cdn.leekduck.com/assets/img/pokemon_icons/pokemon_icon_252_00.png",
+    "canBeShiny": true,
+    "eventName": "Treecko Community Day Classic",
+    "eventSlug": "january-communitydayclassic2027",
+    "start": "2027-01-02T14:00:00",
+    "end": "2027-01-02T17:00:00"
   }
 ]
